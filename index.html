@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head> <!-- Metadatos de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea xdddxdd</title>
+</head>
+
+
+<body>
+
+    <h1>Lista de Tareas</h1> <!-- Título de la página -->
+
+    <p>Tareas agregadas: </p> <span id ="contador">0</span> <!-- Texto de tareas seguido de un SPAN ID, donde es el contador, agregando el id contador para poder manipularlo --> 
+
+    <ul id="listaTareas"> <!-- Lista desornenada con el id para poder manipularla despues --></ul>
+
+    <button onclick="agregarTarea()">Agregar Tarea</button> <!-- Boton con la propiedad onclick haciendo referencia a la funcion de JS agregarTarea() -->
+
+
+
+
+
+    <script> // Inicio del script de JS
+
+        let contador = 0; // Variable contador inicializada en 0
+
+        function agregarTarea() { // Funcion agregarTarea
+
+            const lista = document.getElementById("listaTareas"); // Variable lista que obtiene el elemento con el id listaTareas
+
+            const nuevaTarea = document.createElement("li"); // Variable nuevaTarea que crea un nuevo elemento de lista (li)
+
+            contador++;     // Incrementa el contador en 1 cada vez que se llama a la funcion
+
+            nuevaTarea.textContent = "Tarea " + contador; // Asigna el texto "Tarea " seguido del numero del contador a la nueva tarea
+
+            lista.appendChild(nuevaTarea); // Agrega la nueva tarea como un hijo de la lista de tareas 
+
+            document.getElementById("contador").textContent = contador; // Actualiza el contenido del span con id contador para reflejar el numero actual de tareas agregadas
+        }
+
+
+
+
+
+
+    </script>
+
+    
+    
+</body>
+
+
+</html>
